@@ -6,4 +6,4 @@ package _go
 const NacosRef = "develop"
 
 // NacosCommit is the exact alibaba/nacos commit the protos were generated from.
-const NacosCommit = "a82b95acd29f0a69c6701b4c7d9e68d423c58458"
+const NacosCommit = "d58e2bf4cd86f927e9877f551802bd6b677496b0"
