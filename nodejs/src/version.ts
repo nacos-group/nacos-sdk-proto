@@ -4,4 +4,4 @@
 export const NACOS_REF = "develop";
 
 /** The exact alibaba/nacos commit the protos were generated from. */
-export const NACOS_COMMIT = "d58e2bf4cd86f927e9877f551802bd6b677496b0";
+export const NACOS_COMMIT = "6296592d6b777143f5ec15a6c3f5768d4583d566";
